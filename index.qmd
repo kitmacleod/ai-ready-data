@@ -13,7 +13,7 @@ body-classes: home
 <h1>Ready for which use?</h1>
 ```
 
-A dataset is not simply AI-ready or not. It can be well made, well documented and still wrong for the job. This project is developing an open method for judging water and environmental data against one stated use at a time, and for showing the evidence behind each judgement.
+A dataset is not simply AI-ready or not. It can be well made, well documented and still wrong for the job. This project is developing an open method for judging water and environmental data against one stated use at a time, and for showing the evidence behind each judgement. It builds on the FAIR principles and on established standards and guidance, including the CF Conventions and the ESIP AI-ready checklist.
 
 ::: {.hero-links}
 [Read the critical review](review.qmd) [See the method](CONCEPTUAL_MODEL.md)

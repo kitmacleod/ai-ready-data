@@ -1,5 +1,7 @@
 # AI-Ready Water and Environmental Data
 
+**Website: <https://kitmacleod.github.io/ai-ready-data/>**
+
 **Working draft: v0.2.1**  
 **Checkpoint date: 2026-11-07**
 
