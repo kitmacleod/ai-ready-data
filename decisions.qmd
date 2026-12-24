@@ -1,0 +1,13 @@
+---
+title: "Decisions"
+toc: false
+---
+
+Four decisions shape the method. All were accepted on 4 November 2026 and reviewed for v0.2.1.
+
+| Decision | In short |
+|:--|:--|
+| [Definition and positioning](adr/ADR-0001-definition-and-positioning.md) | Define AI-readiness independently of this project's own rules, and build on the ESIP checklist. |
+| [Conformance and fitness](adr/ADR-0002-conformance-vs-fitness.md) | Report conformance separately from fitness for a specific use. |
+| [Open dependencies](adr/ADR-0003-open-normative-dependencies.md) | Nobody should have to buy a standard to apply the method. |
+| [Reuse of standards](adr/ADR-0004-reuse-existing-standards.md) | Rely on existing standards and maintained validators before adding criteria. |

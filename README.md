@@ -66,6 +66,10 @@ The first bounded pilot is HadUK-Grid daily precipitation at nominal 1 km resolu
 
 See `examples/HADUK_GRID_ASSESSMENT_PLAN.md`.
 
+## Website
+
+The site is built with [Quarto](https://quarto.org/) from the documents in this repository, plus `index.qmd`, `review.qmd`, `evidence-check.qmd` and `decisions.qmd`. Preview it with `quarto preview`. Changes merged to `main` are published by `.github/workflows/site.yml`, which needs GitHub Pages to be set to deploy from GitHub Actions.
+
 ## What this project is not
 
 - not a universal AI-ready declaration or certification;

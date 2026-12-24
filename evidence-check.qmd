@@ -1,0 +1,41 @@
+---
+title: "First look at a HadUK-Grid file"
+---
+
+This is a check of one file, made on 24 December 2026 to test the [critical review](review.qmd) against real data. It is not the pilot assessment, and it gives no fitness verdicts.
+
+## The file
+
+| | |
+|:--|:--|
+| Product | [HadUK-Grid v1.3.2.ceda](https://catalogue.ceda.ac.uk/uuid/789b3065d74a4c948ab05d33556c86d0/), 1 km, daily rainfall |
+| File | `rainfall_hadukgrid_uk_1km_day_20250601-20250630.nc` |
+| CEDA directory | `v1.3.2.ceda/1km/rainfall/day/v20260512` |
+| Size | 69,552,427 bytes |
+| SHA-256 | `3dc4135b2d1f0aa36bef8eef8ccd9706`<br>`0c117ae9335f8957d25babaca21f5579` |
+| Declared convention | CF-1.7 |
+
+## What the metadata establishes
+
+- **Variable and units.** `lwe_thickness_of_precipitation_amount`, in mm, summed over time.
+- **Rainfall day.** The time bounds run from 09:00 to 09:00, so the observation day is explicit. The time coordinate itself is 12:00, which is three hours after the start and not the middle of the interval. Software that ignores the bounds could misalign this data with midnight-to-midnight series.
+- **Position.** The map projection, cell bounds, latitude and longitude are all present.
+- **Production method.** Only a reference to the data paper, plus product and version identifiers. There is no `history` attribute.
+
+## What it does not establish
+
+The file has no uncertainty variable, quality flag or other ancillary variable. Nothing in it says how many gauges contributed or how far apart they were.
+
+The [data paper](https://doi.org/10.1002/gdj3.78) does address this. Its authors say that the 1 km grid does not reflect the effective resolution of the underlying observations. A person who follows the reference will learn that. Software reading only the file will not.
+
+## The checker result depends on the version
+
+The IOOS Compliance Checker 6.1.0 was run on the same file three times.
+
+| Checked against | Result |
+|:--|:--|
+| CF 1.7, which the file declares | Errors: `time` and `time_bnds` use the `int64` type. Warning: no `history` attribute. |
+| CF 1.11 | No errors. Warnings: no `history` attribute, a different declared version, and no leap-second metadata. |
+| CF 1.13, the project's target | Would not run. This release has no CF 1.13 checks. |
+
+The errors appear or vanish with the CF version chosen, although the data is the same. An assessment therefore has to say which version it checks against, and why.

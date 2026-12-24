@@ -1,0 +1,80 @@
+project:
+  type: website
+  output-dir: _site
+  post-render: scripts/page-titles.ts
+  render:
+    - index.qmd
+    - review.qmd
+    - evidence-check.qmd
+    - decisions.qmd
+    - PROJECT_STATE.md
+    - CONCEPTUAL_MODEL.md
+    - GLOSSARY.md
+    - SOURCES.md
+    - CHANGELOG.md
+    - LICENSE-NOTE.md
+    - crosswalk/CROSSWALK.md
+    - examples/HADUK_GRID_ASSESSMENT_PLAN.md
+    - adr/ADR-*.md
+  resources:
+    - assets/fonts/*
+
+website:
+  title: "AI-ready water data"
+  description: "An open method for judging whether water and environmental data is ready for a stated AI use."
+  site-url: https://kitmacleod.github.io/ai-ready-data/
+  repo-url: https://github.com/kitmacleod/ai-ready-data
+  repo-actions: [source, issue]
+  search: true
+  page-navigation: false
+  open-graph:
+    image: assets/haduk-grid-2025-06-02.png
+  navbar:
+    background: "#0A3346"
+    foreground: "#FFFFFF"
+    left:
+      - text: Method
+        menu:
+          - text: Conceptual model
+            href: CONCEPTUAL_MODEL.md
+          - text: Standards crosswalk
+            href: crosswalk/CROSSWALK.md
+          - text: Glossary
+            href: GLOSSARY.md
+          - text: Decisions
+            href: decisions.qmd
+      - text: Pilot
+        menu:
+          - text: HadUK-Grid assessment plan
+            href: examples/HADUK_GRID_ASSESSMENT_PLAN.md
+          - text: First look at a file
+            href: evidence-check.qmd
+      - text: Critical review
+        href: review.qmd
+      - text: Project
+        menu:
+          - text: Current state
+            href: PROJECT_STATE.md
+          - text: Sources
+            href: SOURCES.md
+          - text: Changelog
+            href: CHANGELOG.md
+          - text: Licence note
+            href: LICENSE-NOTE.md
+    tools:
+      - icon: github
+        href: https://github.com/kitmacleod/ai-ready-data
+        aria-label: Project on GitHub
+  page-footer:
+    left: "Working draft v0.2.1. The method has not yet been tested on a completed pilot."
+    right: "Visits are counted with [GoatCounter](https://www.goatcounter.com/)."
+
+format:
+  html:
+    theme: [cosmo, assets/theme.scss]
+    css: assets/fonts.css
+    toc: true
+    toc-title: "On this page"
+    smooth-scroll: false
+    include-in-header: assets/goatcounter.html
+    lang: en-GB
