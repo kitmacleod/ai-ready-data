@@ -75,18 +75,17 @@ I compared it with the [v1.1 checklist text](https://github.com/ESIPFed/data-rea
 |:--|:--|
 | The crosswalk, decision records and examples page were still at v0.2.0, although the changelog describes v0.2.1. The newer files existed only inside a zip. | Fixed with this site, using the files from the zip |
 | The README pointed to a pilot plan that was not in the repository. | Fixed the same way |
-| `LICENSE` grants MIT terms, while the licence note says no decision has been made. Anyone can rely on the MIT grant today. | Needs a decision |
+| `LICENSE` granted MIT terms, while the licence note said no decision had been made. | Fixed on 24 December 2026: [CC BY 4.0 for text, Apache-2.0 for code](LICENSE-NOTE.md) |
 | The source register lists local file names, with few links or DOIs. Readers cannot trace the evidence, which falls short of the project's own evidence rules. | Open |
 | The zip duplicates the repository and is how the two versions drifted apart. A tagged release would do the same job. | Open |
 | MUST, SHOULD and MAY are used as formal terms but never defined. | Open |
 
 ## Suggested order of work
 
-1. Settle the licence, which takes minutes and removes a real ambiguity.
-2. Fix the pilot's version, catchment, period and requirements.
-3. Complete the HadUK-Grid rehearsal and publish it, including the parts that were awkward.
-4. Add Weigel and others to the crosswalk, and rewrite the claim to novelty around what is left.
-5. Repair the model using what the rehearsal exposed, starting with the step from finding to verdict.
-6. Run the second pilot as the real test, with an independent reviewer.
+1. Fix the pilot's version, catchment, period and requirements.
+2. Complete the HadUK-Grid rehearsal and publish it, including the parts that were awkward.
+3. Add Weigel and others to the crosswalk, and rewrite the claim to novelty around what is left.
+4. Repair the model using what the rehearsal exposed, starting with the step from finding to verdict.
+5. Run the second pilot as the real test, with an independent reviewer.
 
-The STAC, RO-Crate and Croissant mappings, a criteria register and any software can all wait until step 6 is done.
+The STAC, RO-Crate and Croissant mappings, a criteria register and any software can all wait until step 5 is done.
