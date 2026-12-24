@@ -50,11 +50,13 @@ There is no overall score and no badge, because the importance of each finding d
 
 :::::: {.hero-map}
 
-![](assets/haduk-grid-2025-06-02.png){fig-alt="Map of rainfall across the UK for 2 June 2025. The heaviest rain is over the western Highlands, the Lake District and Snowdonia, and there is almost none in the south-east."}
+![](assets/haduk-grid-2025-06-02.png){fig-alt="Map of rainfall across the UK for 2 June 2025. The heaviest rain is over the western Highlands, the Lake District and Snowdonia, and there is almost none in the south-east." .light-content}
+
+![](assets/haduk-grid-2025-06-02-dark.png){fig-alt="Map of rainfall across the UK for 2 June 2025. The heaviest rain is over the western Highlands, the Lake District and Snowdonia, and there is almost none in the south-east." .dark-content}
 
 ```{=html}
 <div class="map-key" role="img" aria-label="Rainfall scale in millimetres, from under 0.2 to over 50">
-<span style="--c:#D5DEDC">0</span><span style="--c:#B9D5DA">0.2</span><span style="--c:#92C1CF">1</span><span style="--c:#63A7C0">2</span><span style="--c:#3488AB">5</span><span style="--c:#17688F">10</span><span style="--c:#104B6E">20</span><span style="--c:#0B324D">30</span><span style="--c:#081C2E">50 mm</span>
+<span style="--light:#D5DEDC;--dark:#2B4249">0</span><span style="--light:#B9D5DA;--dark:#2F5563">0.2</span><span style="--light:#92C1CF;--dark:#2F6C82">1</span><span style="--light:#63A7C0;--dark:#2F86A3">2</span><span style="--light:#3488AB;--dark:#45A0BE">5</span><span style="--light:#17688F;--dark:#70B9D0">10</span><span style="--light:#104B6E;--dark:#9DD1E0">20</span><span style="--light:#0B324D;--dark:#C8E6EE">30</span><span style="--light:#081C2E;--dark:#F2FBFD">50 mm</span>
 </div>
 ```
 

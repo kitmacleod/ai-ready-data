@@ -71,7 +71,10 @@ website:
 
 format:
   html:
-    theme: [cosmo, assets/theme.scss]
+    theme:
+      light: [cosmo, assets/light.scss, assets/theme.scss]
+      dark: [cosmo, assets/dark.scss, assets/theme.scss]
+    respect-user-color-scheme: true
     css: assets/fonts.css
     toc: true
     toc-title: "On this page"
