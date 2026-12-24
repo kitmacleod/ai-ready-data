@@ -59,14 +59,14 @@ website:
             href: SOURCES.md
           - text: Changelog
             href: CHANGELOG.md
-          - text: Licence note
+          - text: Licence
             href: LICENSE-NOTE.md
     tools:
       - icon: github
         href: https://github.com/kitmacleod/ai-ready-data
         aria-label: Project on GitHub
   page-footer:
-    left: "Working draft v0.2.1. The method has not yet been tested on a completed pilot."
+    left: "Working draft v0.2.1. The method has not yet been tested on a completed pilot. Text is licensed under [CC BY 4.0](/LICENSE-NOTE.md)."
     right: "Visits are counted with [GoatCounter](https://www.goatcounter.com/)."
 
 format:

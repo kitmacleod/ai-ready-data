@@ -4,6 +4,12 @@ All notable changes to the conceptual specification are recorded here.
 
 The project uses semantic versioning as a working convention. Before 1.0, minor releases may contain conceptual or outcome-affecting changes; these must be described explicitly.
 
+## [Unreleased]
+
+### Changed
+
+- Licensing decided: CC BY 4.0 for documents and Apache-2.0 for code, replacing the MIT License. See `LICENSE-NOTE.md`.
+
 ## [0.2.1-working-draft] - 2026-11-07
 
 ### Added

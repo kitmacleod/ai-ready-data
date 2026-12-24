@@ -60,7 +60,7 @@ assessment target
 - `adr/` - accepted material design decisions.
 - `examples/` - bounded pilots used to test and refine the model.
 - `CHANGELOG.md` - version history.
-- `LICENSE-NOTE.md` - unresolved licensing decision.
+- `LICENSE-NOTE.md` - what each licence covers: CC BY 4.0 for documents, Apache-2.0 for code.
 
 ## Current pilot
 
