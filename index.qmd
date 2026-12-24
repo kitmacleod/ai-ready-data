@@ -1,0 +1,75 @@
+---
+pagetitle: "AI-ready water data"
+page-layout: full
+toc: false
+repo-actions: false
+body-classes: home
+---
+
+::::::: {.hero}
+:::::: {.hero-text}
+
+```{=html}
+<h1>Ready for which use?</h1>
+```
+
+A dataset is not simply AI-ready or not. It can be well made, well documented and still wrong for the job. This project is developing an open method for judging water and environmental data against one stated use at a time, and for showing the evidence behind each judgement.
+
+::: {.hero-links}
+[Read the critical review](review.qmd) [See the method](CONCEPTUAL_MODEL.md)
+:::
+
+::: {.file-facts}
+
+## What one rainfall file can tell software
+
+| Question | Is it in the file? |
+|:--|:--|
+| How far apart are the grid cells? | Yes, 1 km |
+| What are the units? | Yes, mm |
+| When does the rainfall day start? | Yes, 09:00 |
+| How fine is the detail the rain gauges can support? | No |
+| How uncertain is each value? | No |
+
+The first three answers come from an existing standard, the CF Conventions. The last two decide whether the data suits a particular model, and they are where this method aims to add something. [How the file was checked](evidence-check.qmd).
+
+:::
+
+## How an assessment works
+
+1. Say exactly which data is being assessed: product, version, variable, period and files.
+2. Collect what existing standards and their checkers already establish. Keep those results as they are.
+3. Add a new criterion only where a documented question is left over.
+4. Write down what the intended use needs, such as spatial detail, time step or acceptable gaps.
+5. Give a verdict for each need. "Requires domain judgement" is a valid verdict.
+6. List what would improve the data or the evidence, then assess again.
+
+There is no overall score and no badge, because the importance of each finding depends on the use.
+
+::::::
+
+:::::: {.hero-map}
+
+![](assets/haduk-grid-2025-06-02.png){fig-alt="Map of rainfall across the UK for 2 June 2025. The heaviest rain is over the western Highlands, the Lake District and Snowdonia, and there is almost none in the south-east."}
+
+```{=html}
+<div class="map-key" role="img" aria-label="Rainfall scale in millimetres, from under 0.2 to over 50">
+<span style="--c:#D5DEDC">0</span><span style="--c:#B9D5DA">0.2</span><span style="--c:#92C1CF">1</span><span style="--c:#63A7C0">2</span><span style="--c:#3488AB">5</span><span style="--c:#17688F">10</span><span style="--c:#104B6E">20</span><span style="--c:#0B324D">30</span><span style="--c:#081C2E">50 mm</span>
+</div>
+```
+
+::: {.map-note}
+Rain in the 24 hours from 09:00 on 2 June 2025, one pixel for each 1&nbsp;km cell. The values between gauges are estimated, so the map looks more detailed than the measurements behind it.
+
+Contains Met Office data © Crown copyright, [HadUK-Grid v1.3.2.ceda](https://catalogue.ceda.ac.uk/uuid/789b3065d74a4c948ab05d33556c86d0/), used under the Open Government Licence v3.0.
+:::
+::::::
+:::::::
+
+::: {.home-body}
+
+## Where the project is
+
+The model, a first crosswalk against existing standards and a plan for the first pilot are written. No assessment has been completed, so the method is still untested. The [critical review](review.qmd) sets out what is strong, what is missing and what to do next.
+
+:::

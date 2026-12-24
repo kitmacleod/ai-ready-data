@@ -1,0 +1,92 @@
+---
+title: "Critical review of v0.2.1"
+description: "What holds up, what does not, and what to do next."
+---
+
+The central idea is sound and worth testing: judge data against a stated use, reuse existing standards, and show the evidence. The weakness is that nothing has been tested. The repository has a careful vocabulary for assessment and no completed assessment, and several gaps in the model will only be settled by doing one.
+
+The first priority is to finish one small pilot. The second is to position the project against a very similar framework published in November 2026.
+
+*Prepared by Claude, an AI system, at Kit Macleod's request on 24 December 2026. It covers every file in the repository, selected outside sources and [one HadUK-Grid file](evidence-check.qmd). Kit has not yet reviewed it. By the project's own rule, treat its claims as leads to verify.*
+
+## What holds up
+
+- **Readiness is tied to a use.** This avoids the misleading comfort of a single score, and separating conformance from fitness is the best decision in the repository.
+- **New criteria have to be justified.** The residual-gap rule is a real brake on writing yet another checklist.
+- **The effective-resolution example is well chosen.** The file check supports it: spacing is encoded, while the detail the gauges can support is not. GeoCroissant 1.0 has the same limit, since its [spatial resolution property](https://docs.mlcommons.org/croissant/docs/croissant-geo-spec.html) is explicitly nominal.
+- **The project is candid.** It says what is unverified, what is deferred and what it will not build.
+
+## Problems that affect the project's direction
+
+### A close neighbour is missing from the prior art
+
+[A Framework for AI-Ready Data in Earth and Environmental Science](https://arxiv.org/abs/2611.27313) (Weigel and others) was submitted to arXiv on 23 November 2026, after the v0.2.1 checkpoint. It has 25 criteria, builds on ESIP, treats readiness as transparency and fitness for purpose, rates importance by use case and rejects a single score.
+
+That overlaps with much of what this project presents as distinctive. It also calls its criterion codes "AIR-IDs", which invites confusion with the `AIR-D1-RES-001` pattern here.
+
+What still looks distinct is narrower: bounded targets, evidence records that can be replayed, verdicts for each requirement, and effective resolution. I found no criterion for effective resolution in the paper.
+
+**Do next:** add it to the crosswalk, state the difference in a paragraph, and choose another identifier prefix.
+
+### The first pilot is a weak test
+
+The plan calls HadUK-Grid a "strong falsification test". But the central finding is already known, because the data paper itself says that 1 km is not the effective resolution. The product is also unusually well documented. The pilot will show that the model can *record* a known limitation, not that it can *find* one.
+
+**Do next:** keep HadUK-Grid as a rehearsal, and keep it short. Then use NRFA-style flow data or the Riverfly case as the real test, with a reviewer who has not seen the expected answer. Decide beforehand what result would count against the model.
+
+### The pilot cannot start as written
+
+The version, period, region, required spatial support and acceptable gaps are all "TBD". Without them there is no use to assess against.
+
+**Do next:** fix them now. A workable choice is v1.3.2.ceda daily rainfall for one named catchment and a ten-year period, used as a predictor in a daily streamflow model.
+
+## Gaps in the model
+
+### Core conformance has no content
+
+It is one of three assessment levels, but the model gives it one line and no requirements. Nor does it say how the levels interact. Can data fail core conformance and still be supported for a use? The second decision record implies that it can, but the model never says so.
+
+### The step from finding to verdict is undefined
+
+The model lists criterion results and use verdicts, with nothing to connect them. Two assessors could agree on every finding and still reach different verdicts. "Partially met", "material" and "undue manual intervention" also have no test.
+
+**Do next:** require each verdict to name the requirement, the findings used and the reason. A sentence is enough for now.
+
+### Judgement and determinism pull against each other
+
+Section 13 says evaluation should be a deterministic function of its inputs, while other sections rely on domain judgement. Both can hold if each judgement is recorded as an input with a name, a date and a reason. The crosswalk says this, but the model's list of evidence types leaves judgement out.
+
+### Delegating to validators is harder than it sounds
+
+The project targets CF 1.13. The current [IOOS checker](https://pypi.org/project/compliance-checker/) stops at CF 1.11, and the latest [`cfchecker`](https://pypi.org/project/cfchecker/) release, from May 2021, stops at 1.8. The HadUK-Grid file declares CF 1.7, and its errors [change with the version used](evidence-check.qmd#the-checker-result-depends-on-the-version).
+
+**Do next:** check against the version a file declares, report newer versions separately, and record which checks could not be run.
+
+### The crosswalk misreads ESIP in two places
+
+I compared it with the [v1.1 checklist text](https://github.com/ESIPFed/data-readiness).
+
+- It credits ESIP's quality section with covering uncertainty. The checklist defines uncertainty in an appendix but never asks about it, so the gap is larger than the crosswalk says.
+- It omits ESIP's questions on whether gridded data came from irregular sampling, and whether the original sampling is available. Those bear directly on effective resolution, so the gap there is smaller than claimed.
+
+## Problems in the repository
+
+| Problem | Status |
+|:--|:--|
+| The crosswalk, decision records and examples page were still at v0.2.0, although the changelog describes v0.2.1. The newer files existed only inside a zip. | Fixed with this site, using the files from the zip |
+| The README pointed to a pilot plan that was not in the repository. | Fixed the same way |
+| `LICENSE` grants MIT terms, while the licence note says no decision has been made. Anyone can rely on the MIT grant today. | Needs a decision |
+| The source register lists local file names, with few links or DOIs. Readers cannot trace the evidence, which falls short of the project's own evidence rules. | Open |
+| The zip duplicates the repository and is how the two versions drifted apart. A tagged release would do the same job. | Open |
+| MUST, SHOULD and MAY are used as formal terms but never defined. | Open |
+
+## Suggested order of work
+
+1. Settle the licence, which takes minutes and removes a real ambiguity.
+2. Fix the pilot's version, catchment, period and requirements.
+3. Complete the HadUK-Grid rehearsal and publish it, including the parts that were awkward.
+4. Add Weigel and others to the crosswalk, and rewrite the claim to novelty around what is left.
+5. Repair the model using what the rehearsal exposed, starting with the step from finding to verdict.
+6. Run the second pilot as the real test, with an independent reviewer.
+
+The STAC, RO-Crate and Croissant mappings, a criteria register and any software can all wait until step 6 is done.
